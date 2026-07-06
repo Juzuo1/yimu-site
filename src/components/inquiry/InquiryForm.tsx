@@ -49,6 +49,9 @@ const productModels = [
   "Not Sure / Need Recommendation",
 ];
 
+const turnstileSiteKey =
+  process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY || "1x00000000000000000000AA";
+
 interface InquiryFormProps {
   compact?: boolean;
   prefillModel?: string;
@@ -87,6 +90,7 @@ export default function InquiryForm({
       });
       if (res.ok) {
         setStatus("success");
+        setTurnstileToken("");
         reset();
       } else {
         setStatus("error");
@@ -294,7 +298,7 @@ export default function InquiryForm({
 
         <div className="flex flex-col items-start gap-4 sm:flex-row sm:items-center">
           <Turnstile
-            sitekey="1x00000000000000000000AA"
+            sitekey={turnstileSiteKey}
             onVerify={(token) => setTurnstileToken(token)}
             theme="light"
           />

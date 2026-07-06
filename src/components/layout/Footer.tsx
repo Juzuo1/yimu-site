@@ -34,8 +34,7 @@ const footerColumns = [
     title: "Support",
     links: [
       { label: "Blog", href: "/blog" },
-      { label: "News", href: "/blog?category=news" },
-      { label: "Download", href: "/download" },
+      { label: "News", href: "/blog?category=Industry%20News" },
       { label: "FAQ", href: "/faq" },
       { label: "Privacy Policy", href: "/privacy-policy" },
     ],

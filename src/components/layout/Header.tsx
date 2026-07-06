@@ -37,8 +37,7 @@ const menuItems: MenuItem[] = [
     href: "/blog",
     children: [
       { label: "Blog", href: "/blog" },
-      { label: "News", href: "/blog?category=news" },
-      { label: "Download", href: "/download" },
+      { label: "News", href: "/blog?category=Industry%20News" },
     ],
   },
   { label: "About Us", href: "/about" },

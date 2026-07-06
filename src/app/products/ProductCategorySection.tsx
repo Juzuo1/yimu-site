@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
 import { categories, getProductsByCategory } from "../../../content/products";
@@ -9,6 +9,25 @@ import InquiryForm from "@/components/inquiry/InquiryForm";
 
 export default function ProductCategorySection() {
   const [activeCategory, setActiveCategory] = useState(categories[0].slug);
+  const activeCategoryData = categories.find((c) => c.slug === activeCategory);
+
+  useEffect(() => {
+    const syncCategoryFromHash = () => {
+      const hash = window.location.hash.replace("#", "");
+      if (categories.some((cat) => cat.slug === hash)) {
+        setActiveCategory(hash);
+      }
+    };
+
+    syncCategoryFromHash();
+    window.addEventListener("hashchange", syncCategoryFromHash);
+    return () => window.removeEventListener("hashchange", syncCategoryFromHash);
+  }, []);
+
+  const handleCategoryChange = (slug: string) => {
+    setActiveCategory(slug);
+    window.history.replaceState(null, "", `#${slug}`);
+  };
 
   return (
     <>
@@ -19,7 +38,7 @@ export default function ProductCategorySection() {
             {categories.map((cat) => (
               <button
                 key={cat.slug}
-                onClick={() => setActiveCategory(cat.slug)}
+                onClick={() => handleCategoryChange(cat.slug)}
                 className={`whitespace-nowrap px-5 py-4 text-[14px] font-medium transition-all md:px-6 md:text-[15px] ${
                   activeCategory === cat.slug
                     ? "border-b-[3px] border-[#f18336] text-[#f18336]"
@@ -34,15 +53,15 @@ export default function ProductCategorySection() {
       </nav>
 
       {/* Product Grid */}
-      <section className="bg-[#f9f9fb] py-12 md:py-20">
+      <section id={activeCategory} className="bg-[#f9f9fb] py-12 md:py-20">
         <div className="mx-auto max-w-[1400px] px-4 lg:px-8">
           {/* Category Description */}
           <div className="mb-10">
             <h2 className="font-heading text-[28px] font-bold text-[#141617] md:text-[36px]">
-              {categories.find((c) => c.slug === activeCategory)?.name} Batteries
+              {activeCategoryData?.name} Batteries
             </h2>
             <p className="mt-2 max-w-3xl text-[15px] text-[#46494a]">
-              {categories.find((c) => c.slug === activeCategory)?.description}
+              {activeCategoryData?.description}
             </p>
           </div>
 

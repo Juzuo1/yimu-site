@@ -113,9 +113,6 @@ export default async function ProductDetailPage({ params }: Props) {
                 <a href="#inquiry" className="inline-flex items-center justify-center rounded-full bg-[#f18336] px-7 py-3 text-[15px] font-semibold text-white transition-all hover:bg-[#e07528] hover:shadow-lg">
                   Request A Quote
                 </a>
-                <button className="inline-flex items-center justify-center rounded-full border-2 border-[#e2e2e2] px-7 py-3 text-[15px] font-semibold text-[#141617] transition-all hover:border-[#f18336] hover:text-[#f18336]">
-                  Download Datasheet
-                </button>
               </div>
             </div>
           </div>
