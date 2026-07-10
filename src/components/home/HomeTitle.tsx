@@ -12,9 +12,9 @@ export default function HomeTitle() {
         <p className="mx-auto mt-5 max-w-3xl text-[16px] leading-relaxed text-[#46494a] md:text-[18px]">
           YIMU is a professional manufacturer of home energy storage lithium
           batteries. We provide high-quality LiFePO4 battery solutions including
-          wall-mounted, rack-mounted, stackable, and all-in-one energy storage
-          systems. CE, RoHS, UN38.3 certified with 6000+ cycle life and 10-year
-          warranty.
+          vertical, wall mounted, rack mounted, stackable, horizontal, and
+          energy storage cabinet systems. CE, RoHS, and UN38.3 certified with
+          6000+ cycle life and a 10-year warranty.
         </p>
         <Link
           href="/about"

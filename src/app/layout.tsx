@@ -24,14 +24,16 @@ export const metadata: Metadata = {
     template: "%s | YIMU Energy",
   },
   description:
-    "YIMU is a leading manufacturer of LiFePO4 home energy storage batteries. Wall-mounted, rack-mounted, stackable, and all-in-one ESS solutions. CE/RoHS/UN38.3 certified. Factory direct price. Get a quote now.",
+    "YIMU is a leading manufacturer of LiFePO4 home energy storage batteries, including vertical, wall mounted, rack mounted, stackable, horizontal, and energy storage cabinet solutions.",
   keywords: [
     "home energy storage battery",
     "lifepo4 battery manufacturer",
-    "wall mounted energy storage",
+    "vertical lithium battery",
+    "wall mounted lithium battery",
+    "rack mounted lithium battery",
     "stackable lithium battery",
-    "rack mounted battery",
-    "solar battery storage",
+    "horizontal lithium battery",
+    "energy storage cabinet",
     "YIMU energy",
   ],
   authors: [{ name: "YIMU Energy" }],
@@ -43,7 +45,7 @@ export const metadata: Metadata = {
     siteName: "YIMU Energy",
     title: "YIMU | Home Energy Storage Battery Manufacturer",
     description:
-      "Leading LiFePO4 home energy storage battery manufacturer. Wall-mounted, rack-mounted, stackable & all-in-one ESS. Factory direct price.",
+      "Leading LiFePO4 home energy storage battery manufacturer for vertical, wall mounted, rack mounted, stackable, horizontal, and cabinet solutions.",
   },
   robots: {
     index: true,

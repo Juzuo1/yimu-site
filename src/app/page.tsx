@@ -11,7 +11,7 @@ import CtaSection from "@/components/home/CtaSection";
 export const metadata: Metadata = {
   title: "YIMU | Home Energy Storage Battery Manufacturer",
   description:
-    "YIMU is a leading manufacturer of LiFePO4 home energy storage batteries. Wall-mounted, rack-mounted, stackable, and all-in-one ESS solutions. CE/RoHS/UN38.3 certified. Factory direct price. Get a quote now.",
+    "YIMU is a leading manufacturer of LiFePO4 home energy storage batteries, including vertical, wall mounted, rack mounted, stackable, horizontal, and energy storage cabinet solutions.",
 };
 
 export default function HomePage() {

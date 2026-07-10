@@ -5,6 +5,7 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import Turnstile from "react-turnstile";
+import { inquiryProductModels } from "../../../content/products";
 
 const inquirySchema = z.object({
   fullName: z.string().min(2, "Name is required"),
@@ -31,22 +32,6 @@ const countries = [
   "United Arab Emirates", "Saudi Arabia", "Qatar", "Kuwait",
   "Brazil", "Mexico", "Chile", "Argentina", "Colombia",
   "Other",
-];
-
-const productModels = [
-  "Wall Mounted - 5kWh",
-  "Wall Mounted - 10kWh",
-  "Wall Mounted - 15kWh",
-  "Wall Mounted - 20kWh",
-  "Stackable - High Voltage",
-  "Stackable - Low Voltage",
-  "Rack Mounted - Low Voltage",
-  "Rack Mounted - High Voltage",
-  "All In One ESS",
-  "DC Side - 112kWh",
-  "DC Side - 225kWh",
-  "BESS Container",
-  "Not Sure / Need Recommendation",
 ];
 
 const turnstileSiteKey =
@@ -222,7 +207,7 @@ export default function InquiryForm({
               className="w-full rounded-lg border border-gray-200 px-4 py-2.5 text-[14px] text-[#141617] outline-none transition-colors focus:border-[#f18336] focus:ring-1 focus:ring-[#f18336]"
             >
               <option value="">Select Model</option>
-              {productModels.map((m) => (
+              {inquiryProductModels.map((m) => (
                 <option key={m} value={m}>{m}</option>
               ))}
             </select>

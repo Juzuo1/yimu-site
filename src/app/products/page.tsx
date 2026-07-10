@@ -4,7 +4,7 @@ import ProductCategorySection from "./ProductCategorySection";
 export const metadata: Metadata = {
   title: "Products | Home Energy Storage Batteries | YIMU",
   description:
-    "Explore YIMU's complete range of LiFePO4 energy storage batteries: wall-mounted, stackable, rack-mounted, all-in-one ESS, DC side, and BESS containers. CE/RoHS/UN38.3 certified.",
+    "Explore YIMU's complete range of LiFePO4 energy storage products, including vertical, wall mounted, rack mounted, stackable, horizontal, and energy storage cabinet solutions.",
 };
 
 export default function ProductsPage() {

@@ -4,6 +4,7 @@ import { useState, useRef, useEffect } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { HiMenu, HiX, HiChevronDown, HiSearch } from "react-icons/hi";
+import { categories } from "../../../content/products";
 
 interface SubMenuItem {
   label: string;
@@ -21,14 +22,10 @@ const menuItems: MenuItem[] = [
   {
     label: "Products",
     href: "/products",
-    children: [
-      { label: "Wall Mounted Battery", href: "/products#wall-mounted" },
-      { label: "Stackable Battery", href: "/products#stackable" },
-      { label: "Rack Mounted Battery", href: "/products#rack-mounted" },
-      { label: "All In One ESS", href: "/products#all-in-one" },
-      { label: "DC Side Battery", href: "/products#dc-side" },
-      { label: "BESS Container", href: "/products#bess" },
-    ],
+    children: categories.map((category) => ({
+      label: category.name,
+      href: `/products#${category.slug}`,
+    })),
   },
   { label: "Solutions", href: "/solutions" },
   { label: "Cases", href: "/cases" },

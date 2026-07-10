@@ -7,18 +7,15 @@ import {
   FaTiktok,
   FaWhatsapp,
 } from "react-icons/fa";
+import { categories } from "../../../content/products";
 
 const footerColumns = [
   {
     title: "Products",
-    links: [
-      { label: "Wall Mounted Battery", href: "/products#wall-mounted" },
-      { label: "Stackable Battery", href: "/products#stackable" },
-      { label: "Rack Mounted Battery", href: "/products#rack-mounted" },
-      { label: "All In One ESS", href: "/products#all-in-one" },
-      { label: "DC Side Battery", href: "/products#dc-side" },
-      { label: "BESS Container", href: "/products#bess" },
-    ],
+    links: categories.map((category) => ({
+      label: category.name,
+      href: `/products#${category.slug}`,
+    })),
   },
   {
     title: "Explore",

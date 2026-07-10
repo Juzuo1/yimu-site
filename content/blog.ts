@@ -13,14 +13,14 @@ export const blogPosts: BlogPost[] = [
     slug: "yimu-snec-2026",
     title: "YIMU Showcases Next-Gen Energy Storage Solutions at SNEC 2026",
     excerpt:
-      "YIMU presented its latest wall-mounted, stackable, and commercial battery systems to global solar and storage buyers in Shanghai.",
+      "YIMU presented its latest vertical, wall mounted, stackable, and cabinet battery systems to global solar and storage buyers in Shanghai.",
     date: "June 15, 2026",
     category: "Industry News",
     readTime: "4 min read",
     sections: [
       {
         heading: "What YIMU Presented",
-        body: "At SNEC 2026, YIMU focused on practical storage products for residential distributors, solar installers, and commercial project developers. The featured lineup included low-voltage wall-mounted batteries, high-voltage stackable systems, rack-mounted modules, and outdoor DC-side cabinets.",
+        body: "At SNEC 2026, YIMU focused on practical storage products for residential distributors, solar installers, and commercial project developers. The featured lineup included vertical lithium batteries, wall mounted batteries, rack mounted modules, stackable systems, horizontal lithium batteries, and outdoor energy storage cabinets.",
       },
       {
         heading: "Buyer Priorities",

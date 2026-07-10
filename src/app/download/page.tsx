@@ -12,7 +12,7 @@ const resources = [
   {
     title: "Product Catalog",
     type: "PDF",
-    desc: "Complete overview of wall-mounted, stackable, rack-mounted, all-in-one, DC-side, and BESS product series.",
+    desc: "Complete overview of vertical, wall mounted, rack mounted, stackable, horizontal, and energy storage cabinet product series.",
     icon: FaFileAlt,
   },
   {

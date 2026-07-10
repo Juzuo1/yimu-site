@@ -16,7 +16,7 @@ const newsItems: NewsItem[] = [
   {
     title: "YIMU Showcases Next-Gen Energy Storage Solutions at SNEC 2026",
     excerpt:
-      "YIMU presented its latest wall-mounted and stackable battery systems at the SNEC 2026 exhibition in Shanghai, attracting global buyers.",
+      "YIMU presented its latest vertical, wall mounted, stackable, and cabinet battery systems at the SNEC 2026 exhibition in Shanghai.",
     date: "June 15, 2026",
     category: "Exhibition",
     slug: "yimu-snec-2026",
@@ -43,7 +43,7 @@ const newsItems: NewsItem[] = [
   {
     title: "YIMU Completes 50MWh Residential Storage Project in South Africa",
     excerpt:
-      "YIMU delivered 2,000+ wall-mounted battery units for a large-scale residential solar-plus-storage project across South Africa.",
+      "YIMU delivered 2,000+ wall mounted lithium battery units for a large-scale residential solar-plus-storage project across South Africa.",
     date: "April 22, 2026",
     category: "Case Study",
     slug: "south-africa-project",

@@ -3,50 +3,54 @@ import Link from "next/link";
 const solutions = [
   {
     title: "Home Energy Storage",
-    icon: "🏠",
-    description: "Complete residential battery storage solutions for solar self-consumption, time-of-use optimization, and backup power. Our wall-mounted, stackable, and rack-mounted LiFePO4 batteries are designed for seamless integration with existing solar systems.",
+    icon: "01",
+    description:
+      "Complete residential battery storage solutions for solar self-consumption, time-of-use optimization, and backup power. Our vertical, wall mounted, rack mounted, stackable, and horizontal LiFePO4 batteries are designed for seamless integration with existing solar systems.",
     features: [
-      "5-30kWh scalable capacity for any home size",
+      "5kWh to 30kWh scalable options for different home sizes",
       "Seamless integration with major inverter brands",
-      "Smart energy management with mobile app",
+      "Smart energy management and backup support",
       "10-year warranty with 6000+ cycle life",
-      "IP65 rated for indoor/outdoor installation",
+      "Indoor and outdoor product options",
     ],
   },
   {
     title: "Commercial & Industrial",
-    icon: "🏭",
-    description: "High-capacity battery systems for commercial peak shaving, demand response, and industrial backup power. Our DC-side and all-in-one ESS solutions help businesses reduce electricity costs and ensure power reliability.",
+    icon: "02",
+    description:
+      "High-capacity battery systems for commercial peak shaving, demand response, and industrial backup power. Our energy storage cabinet solutions help businesses reduce electricity costs and improve power reliability.",
     features: [
-      "100kWh to 2MWh scalable configurations",
-      "Peak shaving reduces demand charges by up to 40%",
-      "Seamless grid-tied and off-grid operation",
+      "112kWh to 225kWh cabinet solutions for C&I projects",
+      "Peak shaving support for lower demand charges",
+      "Grid-tied and backup operating strategies",
       "Remote monitoring and diagnostics platform",
-      "Rapid ROI typically within 2-3 years",
+      "Rapid deployment for solar-plus-storage projects",
     ],
   },
   {
     title: "Microgrid & Off-Grid",
-    icon: "🏝️",
-    description: "Complete off-grid and microgrid solutions for remote areas, islands, and communities without reliable grid access. Our containerized BESS solutions provide utility-grade power independence.",
+    icon: "03",
+    description:
+      "Complete off-grid and microgrid solutions for remote areas, islands, and communities without reliable grid access. Our energy storage cabinet solutions provide dependable power support for hybrid systems.",
     features: [
-      "Containerized BESS from 500kW to 2MW",
-      "Solar + battery + generator hybrid control",
-      "Remote monitoring via satellite/cellular",
-      "Rugged design for harsh environments",
-      "Turnkey EPC service available",
+      "Cabinet-based storage for hybrid microgrids",
+      "Solar + battery + generator control support",
+      "Remote monitoring via networked EMS platforms",
+      "Rugged outdoor design for demanding environments",
+      "Turnkey support for project customization",
     ],
   },
   {
     title: "OEM & ODM Services",
-    icon: "🔧",
-    description: "Custom battery design and manufacturing for brands and distributors. We offer flexible OEM/ODM services with your branding, custom specifications, and tailored enclosure designs.",
+    icon: "04",
+    description:
+      "Custom battery design and manufacturing for brands and distributors. We offer flexible OEM/ODM services with your branding, custom specifications, and tailored enclosure designs.",
     features: [
       "Custom voltage, capacity, and form factor",
       "Your brand logo and packaging design",
       "Custom BMS and communication protocols",
-      "MOQ as low as 20 units for sampling",
-      "Fast prototyping and certification support",
+      "MOQ support for sampling and pilot orders",
+      "Fast prototyping and certification coordination",
     ],
   },
 ];
@@ -69,43 +73,43 @@ export default function SolutionsPage() {
       <section className="bg-white py-16 md:py-24">
         <div className="mx-auto max-w-[1400px] px-4 lg:px-8">
           <div className="space-y-16">
-            {solutions.map((sol, i) => (
+            {solutions.map((solution, index) => (
               <div
-                key={sol.title}
-                className={`grid grid-cols-1 gap-10 lg:grid-cols-2 lg:gap-16 ${
-                  i % 2 === 1 ? "lg:flex-row-reverse" : ""
-                }`}
+                key={solution.title}
+                className="grid grid-cols-1 gap-10 lg:grid-cols-2 lg:gap-16"
               >
-                {/* Image placeholder */}
-                <div className={`flex h-[280px] items-center justify-center rounded-2xl bg-gradient-to-br ${
-                  i % 2 === 0
-                    ? "from-[#fde8d7]/50 to-[#f9f9fb]"
-                    : "from-[#141617]/5 to-[#f9f9fb]"
-                } md:h-[350px] ${i % 2 === 1 ? "lg:order-2" : ""}`}>
-                  <span className="text-[60px]">{sol.icon}</span>
+                <div
+                  className={`flex h-[280px] items-center justify-center rounded-2xl bg-gradient-to-br md:h-[350px] ${
+                    index % 2 === 0
+                      ? "from-[#fde8d7]/50 to-[#f9f9fb]"
+                      : "from-[#141617]/5 to-[#f9f9fb] lg:order-2"
+                  }`}
+                >
+                  <span className="text-[52px] font-bold text-[#f18336]">
+                    {solution.icon}
+                  </span>
                 </div>
 
-                {/* Content */}
-                <div className={`flex flex-col justify-center ${i % 2 === 1 ? "lg:order-1" : ""}`}>
+                <div className={`flex flex-col justify-center ${index % 2 === 1 ? "lg:order-1" : ""}`}>
                   <h2 className="font-heading text-[28px] font-bold text-[#141617] md:text-[36px]">
-                    {sol.title}
+                    {solution.title}
                   </h2>
                   <p className="mt-4 text-[16px] leading-relaxed text-[#46494a]">
-                    {sol.description}
+                    {solution.description}
                   </p>
                   <ul className="mt-5 space-y-2.5">
-                    {sol.features.map((f) => (
-                      <li key={f} className="flex items-start gap-2 text-[15px] text-[#46494a]">
+                    {solution.features.map((feature) => (
+                      <li key={feature} className="flex items-start gap-2 text-[15px] text-[#46494a]">
                         <svg className="mt-0.5 h-5 w-5 flex-shrink-0 text-[#f18336]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                         </svg>
-                        {f}
+                        {feature}
                       </li>
                     ))}
                   </ul>
                   <Link
                     href="/contact"
-                    className="mt-6 inline-flex items-center justify-center rounded-full bg-[#f18336] px-7 py-3 text-[15px] font-semibold text-white transition-all hover:bg-[#e07528] hover:shadow-lg w-fit"
+                    className="mt-6 inline-flex w-fit items-center justify-center rounded-full bg-[#f18336] px-7 py-3 text-[15px] font-semibold text-white transition-all hover:bg-[#e07528] hover:shadow-lg"
                   >
                     Request This Solution
                   </Link>

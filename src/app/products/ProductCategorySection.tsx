@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
+import Image from "next/image";
 import { categories, getProductsByCategory } from "../../../content/products";
 import type { Product } from "../../../content/products";
 import InquiryForm from "@/components/inquiry/InquiryForm";
@@ -58,7 +59,7 @@ export default function ProductCategorySection() {
           {/* Category Description */}
           <div className="mb-10">
             <h2 className="font-heading text-[28px] font-bold text-[#141617] md:text-[36px]">
-              {activeCategoryData?.name} Batteries
+              {activeCategoryData?.name}
             </h2>
             <p className="mt-2 max-w-3xl text-[15px] text-[#46494a]">
               {activeCategoryData?.description}
@@ -79,16 +80,28 @@ export default function ProductCategorySection() {
                     href={`/products/${product.slug}`}
                     className="group block overflow-hidden rounded-xl border border-gray-100 bg-white shadow-sm transition-all hover:-translate-y-2 hover:shadow-xl"
                   >
-                    <div className="flex h-[220px] items-center justify-center bg-gradient-to-br from-[#fde8d7]/30 to-[#f9f9fb]">
-                      <div className="text-center">
-                        <div className="mx-auto mb-2 flex h-14 w-14 items-center justify-center rounded-full bg-[#fde8d7]">
-                          <svg className="h-7 w-7 text-[#f18336]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13 10V3L4 14h7v7l9-11h-7z" />
-                          </svg>
-                        </div>
-                        <span className="text-[14px] font-medium text-[#f18336]">{product.voltage}</span>
+                    {product.categorySlug === "vertical" ? (
+                      <div className="relative h-[220px] overflow-hidden bg-white">
+                        <Image
+                          src={product.image}
+                          alt={product.name}
+                          fill
+                          sizes="(max-width: 1024px) 100vw, 33vw"
+                          className="object-contain p-4 transition-transform duration-300 group-hover:scale-[1.03]"
+                        />
                       </div>
-                    </div>
+                    ) : (
+                      <div className="flex h-[220px] items-center justify-center bg-gradient-to-br from-[#fde8d7]/30 to-[#f9f9fb]">
+                        <div className="text-center">
+                          <div className="mx-auto mb-2 flex h-14 w-14 items-center justify-center rounded-full bg-[#fde8d7]">
+                            <svg className="h-7 w-7 text-[#f18336]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                          </div>
+                          <span className="text-[14px] font-medium text-[#f18336]">{product.voltage}</span>
+                        </div>
+                      </div>
+                    )}
                     <div className="p-5">
                       <h3 className="font-heading text-[18px] font-semibold text-[#141617] group-hover:text-[#f18336] transition-colors">
                         {product.name}
@@ -131,12 +144,12 @@ export default function ProductCategorySection() {
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-2">
             <div className="flex flex-col justify-center text-white">
               <h2 className="font-heading text-[28px] font-bold md:text-[36px]">
-                Need a Custom Battery Solution?
+                Need a Custom Energy Storage Solution?
               </h2>
               <p className="mt-4 text-[16px] leading-relaxed text-gray-400">
                 We provide OEM/ODM services with customizable voltage, capacity,
-                and enclosure designs. Tell us your requirements and get a
-                tailored quotation.
+                cabinet structure, and branding options. Tell us your
+                requirements and get a tailored quotation.
               </p>
             </div>
             <InquiryForm compact />

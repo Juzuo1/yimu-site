@@ -19,7 +19,7 @@ const slides: Slide[] = [
     alt: "YIMU home energy storage lithium battery product banner",
     title: "Home Energy Storage Battery Systems",
     subtitle:
-      "Wall-mounted, rack-mounted, floor-standing, and stackable LiFePO4 solutions.",
+      "Vertical, wall mounted, rack mounted, stackable, horizontal, and energy storage cabinet solutions.",
   },
   {
     image: "/images/hero/oem-odm-banner.png",
